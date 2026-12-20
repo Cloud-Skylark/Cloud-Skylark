@@ -59,4 +59,4 @@
 ## 🔁 How I ship
 
 ```text
-GitHub source  →  Jenkins pipeline  →  Docker build & push  →  Kubernetes deployment
+GitHub source  →  Jenkins pipeline  →  Docker build & push  →  Kubernetes deployment<img width="360" height="640" alt="Gemini_Generated_Gif_770073a5b6ef7f53" src="https://github.com/user-attachments/assets/df347bf9-b0d8-4979-978f-6dec94b4ffa1" />
