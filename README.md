@@ -1,3 +1,4 @@
+<img width="360" height="640" alt="Gemini_Generated_Gif_770073a5b6ef7f53" src="https://github.com/user-attachments/assets/854517d4-3e0e-45c2-ad9e-5e981397da89" />
 <div align="center">
 
 <!-- HERO / ANIME INTRO GIF -->
