@@ -1,8 +1,7 @@
-<img width="360" height="640" alt="Gemini_Generated_Gif_770073a5b6ef7f53" src="https://github.com/user-attachments/assets/854517d4-3e0e-45c2-ad9e-5e981397da89" />
 <div align="center">
 
-<!-- HERO / ANIME INTRO GIF -->
-<img src="./hero-anime.gif?v=1" alt="Badal Ahire — DevOps Engineer" width="100%"/>
+<!-- HERO / VIDEO INTRO -->
+<img src="./hero.svg?v=1" alt="Badal Ahire — DevOps Engineer" width="100%"/>
 
 <br/><br/>
 
@@ -35,29 +34,41 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
+## 🌱 Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 <!-- IDENTITY / GITHUB DASHBOARD -->
 <div align="center">
   <img src="./id-dashboard.svg?v=1" alt="Badal Ahire identity badge and GitHub project dashboard" width="100%"/>
 </div>
 
-<br/><br/>
-
-<div align="center">
+<br/>
 
 ## ⚙️ Production Missions
 
-<a href="https://github.com/Cloud-Skylark/Task-Manager-frontend"><img src="./assets/carts/cloudy-task-manager.svg" width="45%" alt="01 / Cloudy Task Manager"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/Cloud-Skylark/Python-Automation-with-AWS-S3"><img src="./assets/carts/cloudvault-backup.svg" width="45%" alt="02 / CloudVault Backup Automation"/></a>
+| Mission | What it is | Toolchain | ⭐ |
+|---|---|---|:---:|
+| [**01 / Cloudy Task Manager**](https://github.com/Cloud-Skylark/Task-Manager-frontend) | Three-tier task management app with a glass UI, REST API, PostgreSQL persistence, Docker containers and Kubernetes deployment. Built and deployed through a Jenkins CI/CD workflow. | `Java 17` `Spring Boot` `PostgreSQL` `Docker` `Kubernetes` `Jenkins` | **0** |
+| [**02 / CloudVault Backup Automation**](https://github.com/Cloud-Skylark/Python-Automation-with-AWS-S3) | Python CLI tool that creates timestamped ZIP backups and optionally uploads them to AWS S3, with bucket auto-creation, interactive prompts and progress feedback. | `Python` `Boto3` `AWS S3` `tqdm` `CLI` | **0** |
 
-<br/>
-<sub>Click a project cartridge to open it. <a href="https://github.com/Cloud-Skylark?tab=repositories">See all 27 repositories →</a></sub>
+<sub>Public repository star counts checked on 20 Nov 2026. Counts can change; open each project for the latest number.</sub>
+
+<div align="center">
+
+[**→ Explore all 27 repositories**](https://github.com/Cloud-Skylark?tab=repositories)
 
 </div>
-
-<br/>
 
 ## 🔁 How I ship
 
 ```text
-GitHub source  →  Jenkins pipeline  →  Docker build & push  →  Kubernetes deployment<img width="360" height="640" alt="Gemini_Generated_Gif_770073a5b6ef7f53" src="https://github.com/user-attachments/assets/df347bf9-b0d8-4979-978f-6dec94b4ffa1" />
+GitHub source  →  Jenkins pipeline  →  Docker build & push  →  Kubernetes deployment
