@@ -1,28 +1,9 @@
 <div align="center">
 
-<!-- HERO / ANIME INTRO -->
-<table>
-  <tr>
-    <td width="60%" align="left" valign="middle">
-      <code>shinobi@cloud-skylark:~$ summon --profile</code>
-      <br/><br/>
-      <h1>Hi, I'm Badal Ahire 👋</h1>
-      <h3>DevOps Engineer · Cloud & Automation</h3>
-      <p>Building repeatable CI/CD pipelines, containerized workloads, and automated cloud infrastructure — one commit at a time.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Repos-27-ff7b00?style=for-the-badge" alt="27 Repos"/>
-        <img src="https://img.shields.io/badge/Pune%2C%20India-00c853?style=for-the-badge" alt="Pune, India"/>
-        <img src="https://img.shields.io/badge/Open%20to%20Collab-2ea043?style=for-the-badge" alt="Open to Collab"/>
-      </p>
-      <sub><code>NINDŌ · Build · Automate · Deploy · Repeat</code></sub>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/854517d4-3e0e-45c2-ad9e-5e981397da89" width="280" alt="Badal Ahire — Anime DevOps Intro"/>
-    </td>
-  </tr>
-</table>
+<!-- HERO / VIDEO INTRO -->
+<img src="./hero.svg?v=1" alt="Badal Ahire — DevOps Engineer" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <!-- ABOUT / MY WAY -->
 <img src="./about-life.svg?v=1" alt="About the builder and life beyond terminals" width="100%"/>
@@ -49,6 +30,18 @@
 
 ![devops-demo](https://github.com/user-attachments/assets/772a360f-1235-4bb9-a40e-bae6e144c1fe)
 
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## 🌱 Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
