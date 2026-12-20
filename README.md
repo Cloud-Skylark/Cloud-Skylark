@@ -10,17 +10,35 @@
 
 <br/><br/>
 
-<!-- TOOLCHAIN / TECH STACK -->
-<img src="./stack.svg?v=1" alt="Badal's DevOps toolchain constellation" width="100%"/>
+</div>
 
-<br/><br/>
+## 🛠️ Tools & Technologies:
 
-<!-- IDENTITY / GITHUB DASHBOARD -->
-<img src="./id-dashboard.svg?v=1" alt="Badal Ahire identity badge and GitHub project dashboard" width="100%"/>
+| Linux | Terraform | Jenkins | Kubernetes | Ubuntu | Git | Docker | GitHub | VS Code | AWS |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45"/> |
 
-<br/><br/>
+<br/>
+
+<div align="center">
+
+<!-- DEVOPS INFINITY LOOP -->
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
+<br/>
+<img src="https://raw.githubusercontent.com/devops-adeel/devops-adeel/main/images/devops.gif" width="75%" alt="DevOps Lifecycle: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor"/>
+<br/>
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
 </div>
+
+<br/>
+
+<!-- IDENTITY / GITHUB DASHBOARD -->
+<div align="center">
+<img src="./id-dashboard.svg?v=1" alt="Badal Ahire identity badge and GitHub project dashboard" width="100%"/>
+</div>
+
+<br/>
 
 ## ⚙️ Production Missions
 
@@ -41,63 +59,3 @@
 
 ```text
 GitHub source  →  Jenkins pipeline  →  Docker build & push  →  Kubernetes deployment
-```
-
-I focus on repeatable delivery, containerized applications, Linux-based environments and practical cloud automation. The Task Manager project demonstrates the deployment flow; CloudVault explores Python-based backup automation with optional S3 storage.
-
-<div align="center">
-
-## 🌃 My contribution skyline
-
-*Every commit adds another light to the city — regenerated daily by GitHub Actions.*
-
-<img src="./profile-3d-contrib/profile-night-view.svg?v=1" alt="Badal's GitHub contribution city — 3D night view" width="100%"/>
-
-<sub>The first city image appears after the workflow's first successful run.</sub>
-
-<br/><br/>
-
-<!-- CONTACT / LET'S CONNECT -->
-<img src="./connect.svg?v=1" alt="Connect with Badal Ahire" width="100%"/>
-
-<br/>
-
-<a href="https://github.com/Cloud-Skylark"><b>GitHub</b></a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/badal-ahire-45977b294/"><b>LinkedIn</b></a>
-&nbsp;·&nbsp;
-<a href="https://www.instagram.com/dev.cloudy19/"><b>Instagram</b></a>
-&nbsp;·&nbsp;
-<a href="mailto:Cloudyskylark19@gmail.com"><b>Email</b></a>
-
-<br/><br/>
-
-**Cloud is everywhere. So is Cloudy.** ☁️
-
-<sub>Build · Automate · Deploy · Repeat</sub>
-
-</div>
-
----
-
-### 👨‍💻 About Badal
-
-- **Role:** DevOps Engineer
-- **Location:** Pune, India
-- **GitHub:** [@Cloud-Skylark](https://github.com/Cloud-Skylark)
-- **Email:** [Cloudyskylark19@gmail.com](mailto:Cloudyskylark19@gmail.com)
-- **Interests:** Gaming · RC crawling · Reading
-
-### 🧰 Tech arsenal
-
-- **DevOps & Cloud:** Linux, Git, GitHub, Docker, Jenkins, GitHub Actions, Kubernetes, AWS, Terraform, Shell Scripting
-- **Programming & Backend:** Python, Java, Spring Boot, Kotlin, PostgreSQL
-- **Monitoring & Observability:** Prometheus, Grafana
-- **Creative / UI:** HTML, CSS, React, SVG animation
-
-### 🌐 Find me
-
-- [GitHub](https://github.com/Cloud-Skylark)
-- [LinkedIn](https://www.linkedin.com/in/badal-ahire-45977b294/)
-- [Instagram](https://www.instagram.com/dev.cloudy19/)
-- [Email](mailto:Cloudyskylark19@gmail.com)
